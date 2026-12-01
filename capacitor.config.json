@@ -1,0 +1,6 @@
+{
+  "appId":"br.com.registrodesvio",
+  "appName":"Registro de Desvio",
+  "webDir":"www",
+  "bundledWebRuntime":false
+}

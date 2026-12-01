@@ -1,0 +1,9 @@
+REGISTRO DE DESVIO DE SEGURANÇA — ANDROID E iOS
+
+Projeto atualizado com formulário, prévia, salvamento local, histórico, edição de registros, cópia e impressão/PDF.
+
+ANDROID: use o workflow GitHub Actions existente para compilar o APK.
+iOS: para aplicativo nativo (.ipa), é necessário macOS + Xcode + assinatura Apple. Também pode ser instalado como PWA pelo Safari, após hospedar os arquivos em HTTPS.
+
+IMPORTANTE: os registros ficam no armazenamento local de cada aparelho e não sincronizam automaticamente entre dispositivos. Faça cópias dos relatórios.
+Consulte CAPACITOR-SETUP.md para instruções.
